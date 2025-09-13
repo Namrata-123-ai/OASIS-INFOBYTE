@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temprature Converter</title>
+    <link rel="stylesheet" href="src/style/style3.css">
+<!--box icons-->
+    <link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <!--fontawesome cdn link-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+ <div class="container">
+    <div class="temprature-converter">
+        <!--Mobile icon-->
+        <div class="mobile">
+            <p>9.30 AM</p>
+            <div>
+               <i class='bx  bx-signal-4'></i> 
+               <i class='bx  bx-wifi' ></i> 
+               <i class='bx  bxs-battery-full' ></i>
+                 
+            </div>
+        </div>
+        <h2 class="title">Temprature Coverter</h2>
+        <!--Showing Result here-->
+        <div class="result">
+            <span class="result-heading">Result(Celsius)</span>
+            <h2 class="celsius-value" id="celsius">1</h2>
+        </div>
+        <!--input field-->
+        <div class="degree-type">
+            <!--for degrees-->
+            <div class="degree-field">
+                <label for="degree">Degrees</label>
+                <input type="number" name="degree" id="degree">
+            </div>
+            <!--for option selection-->
+            <div class="temp-field">
+                <label for="temp-type">Type</label>
+                <select name="temprature" id="temp-type" autocomplete="on">
+                    <option value="fahrenheit" id="fahrenheit">fahrenheit</option>
+                    <option value="kelvin" id="kelvin">kelvin</option>
+                </select>
+            </div>
+
+        </div>
+        <button id="convert-btn">Convert</button>
+    </div>
+
+ </div>
+   <!--script tags-->
+ <script src="src/js/app.js"></script>
+</body>
+</html>
